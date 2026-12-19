@@ -25,3 +25,12 @@ eureka:
     fetch-registry: true
     service-url:
       defaultZone: http://localhost:8761/eureka/
+
+app:
+  message: 'Day la noi dung doc tu githup ve'
+  
+managerment:
+  endpoints:
+    web:
+      exposure:
+        include: refresh
